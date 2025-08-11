@@ -1,0 +1,8 @@
+pandas
+requests
+python-dotenv
+transformers
+torch
+spacy
+scikit-learn
+streamlit
